@@ -1,0 +1,15 @@
+{
+  "name": "mastra-token-chunk-repro",
+  "version": "1.0.0",
+  "description": "Reproduction: @mastra/rag token chunking splits multi-byte characters",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "repro": "node repro.mjs",
+    "realistic": "node realistic.mjs",
+    "check": "node proposed-fix-check.mjs"
+  },
+  "dependencies": {
+    "@mastra/rag": "2.8.2"
+  }
+}
